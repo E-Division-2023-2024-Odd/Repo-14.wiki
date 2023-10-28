@@ -12,10 +12,12 @@ drill bit dispences | user input
 
 
 
-``````**4.2)FUNCTION TREE**``````
+**4.2)FUNCTION TREE**
+
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/7b923662-2bee-4a88-a104-3d068767ea3a)
 
-``````**4.3) MORPHOLOGICAL CHART**``````
+
+**4.3) MORPHOLOGICAL CHART**
 
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/441568c8-5bb5-4974-a291-334648dc349c)
