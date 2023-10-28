@@ -32,7 +32,7 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |  
   |   |   |   |   |   |  
 
 
-
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 
 
