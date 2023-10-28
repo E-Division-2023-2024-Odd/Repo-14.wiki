@@ -19,6 +19,55 @@ drill bit dispences | user input
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/1bb059ec-0756-432f-a63d-5df3c8837748)
 
 
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Activity - 3 : Morphological Chart
+-- | --
+  | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
+  | 1 | Dispencer |   |   |   |  
+ 
+ 
+ 
+ 
+ 
+  | 2 | Input |   |   |   |  
+ 
+ 
+ 
+ 
+ 
+  | 3 | Storage |   |   |   |  
+ 
+ 
+ 
+ 
+ 
+  | 4 | Indication |   |   |   |  
+ 
+ 
+ 
+ 
+  | 5 | scanner |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |   |   |   |   |  
+ 
+ 
+ 
+ 
+ 
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 <!--EndFragment-->
 </body>
 </html><html>
