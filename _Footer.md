@@ -18,7 +18,9 @@ drill bit dispences | user input
 
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |  
 -- | -- | -- | -- | -- | -- | --
-1 | Dispencer |   |   |   |   |  
+1 | Dispencer |   |   | 
+![mean 3](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/fefdd702-1016-485a-81bf-4fef7608181d)
+  |   |  
   |  
   |  
   |  
