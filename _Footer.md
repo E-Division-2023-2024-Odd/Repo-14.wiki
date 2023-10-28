@@ -1,12 +1,12 @@
 
 
-4.1) ESTABLISHING FUNCTION
+### ### ### ### **4.1) ESTABLISHING ```FUNCTION```**
 
 Functions from User Perspective | Functions from Designer perspective
 -- | --
 drill bit dispences | user input
   | it stores drill bit
-  | it can dispence the drill bit
+  | it can dispence the dri``ll bit
   | it indicates
   | scanning
 
