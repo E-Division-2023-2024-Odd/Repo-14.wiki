@@ -31,44 +31,5 @@ Activity - 3 : Morphological Chart
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Activity - 3 : Morphological Chart
---
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Dispencer |   |   |   |  
 
-
-
-
-
-2 | Input |   |   |   |  
-
-
-
-
-
-3 | Storage |   |   |   |  
-
-
-
-
-
-4 | Indication |   |   |   |  
-
-
-
-
-5 | scanner |   |  
-  |  
-  |  
-  |  
-  |  
-  |  
-  |   |   |   |   |  
-
-
-
-
-
-
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/441568c8-5bb5-4974-a291-334648dc349c)
