@@ -26,3 +26,11 @@ drill bit dispences | user input
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/dd2e7a9d-f4e4-486e-9c53-efe2f806bdc1)
 
+
+**DESIGN 1**
+
+
+**DESIGN 2**
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/e8b80e53-b754-4ea5-b9d0-7477fefeae50)
+
