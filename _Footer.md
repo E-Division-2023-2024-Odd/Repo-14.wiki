@@ -1,7 +1,7 @@
 (https://ibb.co/MRDsMLc)<html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
+4.1) ESTABLISHING FUNCTION
 Functions from User Perspective | Functions from Designer perspective
 -- | --
 drill bit dispences | user input
@@ -12,7 +12,7 @@ drill bit dispences | user input
 
 
 
-
+4.2)FUNCTION TREE
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/1bb059ec-0756-432f-a63d-5df3c8837748)
 
 
