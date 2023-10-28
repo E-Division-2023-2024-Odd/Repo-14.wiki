@@ -1,4 +1,4 @@
-```````**4.1) ESTABLISHING FUNCTION**```````
+**4.1) ESTABLISHING FUNCTION**
 
 Functions from User Perspective | Functions from Designer perspective
 -- | --
