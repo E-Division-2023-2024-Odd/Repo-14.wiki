@@ -13,4 +13,3 @@ drill bit dispences | user input
 <!--EndFragment-->
 </body>
 </html>
-![](htps://ibb.co/MRDsMLc)
