@@ -37,3 +37,22 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |  
 <!--EndFragment-->
 </body>
 </html>
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Activity 4 - Selection of means for each concepts
+-- | --
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+  |   |   |   |  
+dispencing | cyclindrical rotating dispenser with motor | push mechanisum | Rotating dispenser with motor | conver belt
+input | button | RF remote control switch | Starter | switch
+storage | horizontal storage | square storage | Cubiodal storage | verticle storage
+indication | light | digital  indication | Alerter | alert indication
+scanner | collage id | pattern recorded | Finger print reciever | face recognisation
+  |   |   |   |  
+  |   |   |   |  
+
+<!--EndFragment-->
+</body>
+</html>
