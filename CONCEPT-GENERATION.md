@@ -18,8 +18,39 @@ drill bit dispences | user input
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Activity 2 - Function Tree (Paste Image Below)
---
-  | 
-![WhatsApp Image 2023-10-26 at 00 09 44_578f23e2](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/36bd01f0-9c54-4ffe-86ba-f439b7f49b5e)
- 
+Activity 2 - Function Tree 
+
+
+
+![WhatsApp Image 2023-10-25 at 22 14 56_680c444b](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/f8a9bbc2-363b-43d2-b20f-fc257841d8ec)
+_Activity - 3 : Morphological Char		
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/aa183b72-8d78-4985-83d7-fa9a619591af)
+
+			<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Activity 4 - Selection of means for each concepts
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | --
+  |   |   |   |  
+dispencing | cyclindrical rotating dispenser with motor | push mechanisum | Rotating dispenser with motor | conver belt
+input | button | RF remote control switch | Starter | switch
+storage | horizontal storage | square storage | Cubiodal storage | verticle storage
+indication | light | digital  indication | Alerter | alert indication
+scanner | collage id | pattern recorded | Finger print reciever | face recognisation
+
+<!--EndFragment-->
+</body>
+</html>
+  Concept 1
+"C:\Users\harsh\Pictures\CONSPET 1.jpg"
