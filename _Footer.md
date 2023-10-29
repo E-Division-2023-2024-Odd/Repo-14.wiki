@@ -34,3 +34,7 @@ drill bit dispences | user input
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148077478/e8b80e53-b754-4ea5-b9d0-7477fefeae50)
 
+**DESIGN 3**
+![teju](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/3746bd02-43c6-4772-9189-7667c3274d98)
+
+
