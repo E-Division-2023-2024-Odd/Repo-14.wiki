@@ -1,4 +1,4 @@
-ESTABLISH FUNCTION
+# # ESTABLISH FUNCTION
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
@@ -18,12 +18,12 @@ drill bit dispences | user input
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Activity 2 - Function Tree 
+ ## Function Tree 
 
 
 
 ![WhatsApp Image 2023-10-25 at 22 14 56_680c444b](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/f8a9bbc2-363b-43d2-b20f-fc257841d8ec)
-_Activity - 3 : Morphological Char		
+ ### Morphological Chart		
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/aa183b72-8d78-4985-83d7-fa9a619591af)
 
 			<html>
@@ -35,7 +35,7 @@ _Activity - 3 : Morphological Char
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-  | Activity 4 - Selection of means for each concepts
+   ### Selection of means for each concepts
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
