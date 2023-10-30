@@ -60,8 +60,10 @@ scanner | collage id | pattern recorded | Finger print reciever | face recognisa
 ![WhatsApp Image 2023-10-27 at 14 18 40_eff19684](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/b8a8b748-5091-413c-a2b9-6237affafaf5)
 
 
-  ********Concept 3********
-![WhatsApp Image 2023-10-30 at 07 12 08_87955457](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/ebe29e67-7a1d-42c7-b84f-5ba70ea60e36)
+  ********Concept 3*****
+![tej](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/9f8526b8-b72d-4c1a-8672-73030643305b)
+***
+
 ******Concept 4******
 ![WhatsApp Image 2023-10-30 at 12 25 59_96ccfd2c](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/60e6d81d-4ed0-411b-af96-8a285afe6f8b)
 
