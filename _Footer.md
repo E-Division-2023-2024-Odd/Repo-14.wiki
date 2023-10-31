@@ -68,11 +68,7 @@ Design No. | Objective | Score Allocated | Justification for the Score
 ||semi automatic | (+) | It has more semi automatic capabilty than datum
 ||portable | (++) | is more portables as compare to datum
 ||easy to use | (++) | it is more simple to use as compare to datum
-5 | compartment |   |  
-||light weight |   |  
-||semi automatic |   |  
-||portable |   |  
-||easy to use |   |  
+
 
 <!--EndFragment-->
 </body>
