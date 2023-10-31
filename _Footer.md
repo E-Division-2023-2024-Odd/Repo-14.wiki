@@ -93,9 +93,10 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 |SL NO| Subsystem|
 --|--
-|1|Pattern drawing unit|
-|2|Indication|
-|3|Input|
+|1|Scanning|
+|2|Input|
+|3|Storage|
+|4|Accepting and Dispensing Unit
 
 
 </html>
