@@ -71,26 +71,16 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 
 <!--EndFragment-->
-</body>
-</html>
-5.3 SELECTED DESIGN 
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-Activity 2.2  : Subsystem List
---
-SL. No. | Subsystem
-1 | Scanning
-2 | Input
-3 | storage
-4 | Accepting and dispensing
+### 5.3  SELECTED DESIGN 
 
-<!--EndFragment-->
-</body>
-</html>
+![h](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/743b5cc6-136b-41fd-886f-303efc2daede)
+
+
+
+
 
 
 
