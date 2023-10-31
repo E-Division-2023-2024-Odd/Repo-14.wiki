@@ -78,6 +78,30 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 ![h](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/743b5cc6-136b-41fd-886f-303efc2daede)
 
+### **Product Architecture**
+
+### 5.4 Function clustering
+
+
+
+
+
+
+### **Subsystem list**
+<html>
+<body>
+
+|SL NO| Subsystem|
+--|--
+|1|Pattern drawing unit|
+|2|Indication|
+|3|Input|
+
+
+</html>
+</body>
+
+
 
 
 
