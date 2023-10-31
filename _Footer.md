@@ -82,9 +82,7 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 ### 5.4 Function clustering
 
-
-
-
+![tejjjjjjjj](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/56384352-a0eb-4099-b572-61ab1d21d715)
 
 
 ### **Subsystem list**
