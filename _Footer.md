@@ -1,4 +1,4 @@
-**Weights to objectives**
+### **Weights to objectives**
 
 <html>
 <body>
@@ -16,7 +16,7 @@ easy to use | 4
 </body>
 </html>
 
-**Pugh Chart**
+### **Pugh Chart**
 
 <html>
 <body>
