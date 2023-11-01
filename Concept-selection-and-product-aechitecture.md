@@ -83,3 +83,15 @@ Design No. | Objective | Score Allocated | Justification for the Score
 ![tejjjjjjjj](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/9b391422-0d5a-4ba2-b8a2-6cd815b68464)
 
 
+### **Subsystem list**
+
+<html>
+<body>
+
+Sl no | Subsystem
+-- | --
+1|Scanning
+2|Input
+3|Storage
+4|Accepting and Dispensing Unit
+
