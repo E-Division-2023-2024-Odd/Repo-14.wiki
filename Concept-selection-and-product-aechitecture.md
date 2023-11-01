@@ -70,3 +70,9 @@ Design No. | Objective | Score Allocated | Justification for the Score
 <!--EndFragment-->
 </body>
 </html>
+
+
+### **Selected design**
+
+![h](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/e8462018-9d5d-4e40-8ed6-50cecc3b3cdc)
+
