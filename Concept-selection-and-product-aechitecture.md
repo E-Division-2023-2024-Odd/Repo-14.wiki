@@ -76,3 +76,10 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 ![h](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/e8462018-9d5d-4e40-8ed6-50cecc3b3cdc)
 
+### **Product Architecture**
+
+### **5.4Function Clustering**
+
+![tejjjjjjjj](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148057151/9b391422-0d5a-4ba2-b8a2-6cd815b68464)
+
+
