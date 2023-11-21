@@ -18,4 +18,30 @@
 
 ![WhatsApp Image 2023-11-21 at 10 24 28_32dda1d0](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/2a95d1ac-a564-481e-87f4-d86e37def015)
 
+### 3D modelling assemble 
+
+
+
+
+
+
+
+
+
+### Circuit diagram 
+
+![WhatsApp Image 2023-11-21 at 11 02 02_1015dd4e](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/cb83b6bd-8fdd-4268-895d-ac41fe8a6f3b)
+### Flowchart
+
+![WhatsApp Image 2023-11-21 at 10 58 56_bde04be8](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/9b9f6238-a66a-461b-879c-12693c79121a)
+
+### Motor and battery sizing
+
+
+
+
+
+
+
+
 
