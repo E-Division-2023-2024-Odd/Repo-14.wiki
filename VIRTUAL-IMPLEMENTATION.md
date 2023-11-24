@@ -38,6 +38,15 @@
 ### Motor and battery sizing
 
 
+SL.NO | COMPONENT | QUANTITY | VOLTAGE | CURRENT OF COMPONENT | TOTAL CURRENT
+-- | -- | -- | -- | -- | --
+1 | 28BYJ48 STEPPER MOTOR | 3 | 5KV | 40mA | 120mA
+2 | LED | 1 | 3.5 | 30mA | 30mA
+3 | HC-05 BLUETOOYH | 1 | 3.5 | 50mA | 50mA
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
@@ -45,3 +54,7 @@
 
 
 
+[SL.NO](http://sl.no/)	COMPONENT	QUANTITY	VOLTAGE	CURRENT OF COMPONENT	TOTAL CURRENT
+1	28BYJ48 STEPPER MOTOR	3	5KV	40mA	120mA
+2	LED	1	3.5	30mA	30mA
+3	HC-05 BLUETOOYH	1	3.5	50mA	50mA
