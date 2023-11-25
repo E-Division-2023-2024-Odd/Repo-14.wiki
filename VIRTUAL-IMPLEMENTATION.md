@@ -8,11 +8,14 @@
 
 ![WhatsApp Image 2023-11-21 at 10 35 09_c60db00a](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/28430152-1466-4ec9-a313-73099cfdd5e9)
 
+![WhatsApp Image 2023-11-24 at 13 12 04_fbd667ee](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/ddc376da-d286-4e4e-9b4d-975c186c4ca8)
 
 ## 3D MODELS OF ALL PARTS
-![WhatsApp Image 2023-11-21 at 09 12 44_3300764c](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/050ff1ed-33d9-48c1-ab39-7bdecbf4e274)
+![WhatsApp Image 2023-11-24 at 15 16 16_d648aca3](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/7a9d6a4d-538e-4fe2-899f-dccb89c7aef4)
 
-![WhatsApp Image 2023-11-21 at 10 17 56_6056a35a](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/8074eaa1-ffd8-45c4-ae20-f24eba32f63f)
+
+![WhatsApp Image 2023-11-24 at 15 11 59_e0fade33](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/9fe13e57-1504-46e2-a0dc-b1e8c1b23aaf)
+
 
 ![WhatsApp Image 2023-11-21 at 09 14 02_533752de](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/bf4924f2-a5f6-41c4-96f4-2ec8d5c62f8e)
 
@@ -21,6 +24,7 @@
 ### 3D modelling assemble 
 
 
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/decfba5f-b6d2-40db-96fb-93ba331c84c9)
 
 
 
@@ -29,13 +33,18 @@
 
 
 ### Circuit diagram 
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/e242c36a-2cd5-4045-b3c4-775ef2dddf48)
 
-![WhatsApp Image 2023-11-21 at 11 02 02_1015dd4e](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/cb83b6bd-8fdd-4268-895d-ac41fe8a6f3b)
+
+
 ### Flowchart
 
 ![WhatsApp Image 2023-11-21 at 10 58 56_bde04be8](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/9b9f6238-a66a-461b-879c-12693c79121a)
 
 ### Motor and battery sizing
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/2d9b457d-a547-4c81-a1c7-1ac344e0ac86)
+
 
 
 SL.NO | COMPONENT | QUANTITY | VOLTAGE | CURRENT OF COMPONENT | TOTAL CURRENT
