@@ -10,6 +10,8 @@
 
 ![WhatsApp Image 2023-11-24 at 13 12 04_fbd667ee](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/ddc376da-d286-4e4e-9b4d-975c186c4ca8)
 
+![2d Model of inner view of cabinet ](https://1drv.ms/i/s!AlOaEztkD_1ZgUHGQgrHubJ_n2IM?e=CVT9lJ)
+
 ## 3D MODELS OF ALL PARTS
 ![WhatsApp Image 2023-11-24 at 15 16 16_d648aca3](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/7a9d6a4d-538e-4fe2-899f-dccb89c7aef4)
 
