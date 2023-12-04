@@ -24,51 +24,7 @@ drill bit dispences | user input
 
 ![WhatsApp Image 2023-10-25 at 22 14 56_680c444b](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/f8a9bbc2-363b-43d2-b20f-fc257841d8ec)
  ### Morphological Chart		
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-Activity - 3 : Morphological Chart |  
--- | --
-Serial No. | Subfunction | Means 1 | Means 2 | Means 3 | Means 4 | Means 5
-1 | Dispencer |   |   |   |   |  
- 
- 
- 
- 
- 
-2 | Input |   |   |   |   |  
- 
- 
- 
- 
- 
-3 | Storage |   |   |   |   |  
- 
- 
- 
- 
- 
-4 | Indication |   |   |   |   |  
- 
- 
- 
- 
-5 | scanner |   |   |  
-  |   |  
-  |  
-  |  
-  |  
-  |  
-  |   |   |   |   |   |  
- 
- 
- 
- 
- 
 
-<!--EndFragment-->
-</body>
-</html>
 			<html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
