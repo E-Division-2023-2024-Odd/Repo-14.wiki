@@ -26,6 +26,8 @@
 
 ![WhatsApp Image 2023-11-21 at 10 24 28_32dda1d0](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/2a95d1ac-a564-481e-87f4-d86e37def015)
 ![](WhatsApp Image 2023-11-22 at 20.18.18_8331a517)
+![WhatsApp Image 2023-12-04 at 13 08 43_505a512a](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/149033228/5b077dd3-af7e-40e3-a93e-72c5a0484228)
+
 ### 3D modelling assemble 
 
 
