@@ -10,7 +10,8 @@
 
 ![WhatsApp Image 2023-11-24 at 13 12 04_fbd667ee](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/ddc376da-d286-4e4e-9b4d-975c186c4ca8)
 
-![2d Model of inner view of cabinet ](https://1drv.ms/i/s!AlOaEztkD_1ZgUHGQgrHubJ_n2IM?e=CVT9lJ)
+![2d Model of inner view of cabinet ] [574, ABDUL REHMAN BHOLABHAI]
+(https://1drv.ms/i/s!AlOaEztkD_1ZgUHGQgrHubJ_n2IM?e=CVT9lJ)
 ![WhatsApp Image 2023-11-26 at 19 26 48_a25a8f43](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/149033228/93801944-61ae-4df9-b49f-8cce8e820fbc)
 
 
