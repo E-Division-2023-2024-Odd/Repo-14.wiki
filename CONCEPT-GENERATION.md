@@ -23,7 +23,11 @@ drill bit dispences | user input
 
 
 ![WhatsApp Image 2023-10-25 at 22 14 56_680c444b](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/148054588/f8a9bbc2-363b-43d2-b20f-fc257841d8ec)
- ### Morphological Chart		
+ ### Morphological Chart
+![WhatsApp Image 2023-12-04 at 13 31 25_47036d46](https://github.com/E-Division-2023-2024-Odd/Repo-14/assets/149033228/80ab980f-89f1-4481-b168-4557bf629c2e)
+
+
+		
 
 			<html>
 <body>
