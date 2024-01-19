@@ -1,6 +1,7 @@
-Embodied energy: Sum of all energies required to produce goods or services. The concept is usually helpful in determining the efficiency of energy producing or energy saving devices. It also helps us to map the greenhouse emissions and check whether a product is contributing to global warming or not.
+### Embodied energy:
+ Sum of all energies required to produce goods or services. The concept is usually helpful in determining the efficiency of energy producing or energy saving devices. It also helps us to map the greenhouse emissions and check whether a product is contributing to global warming or not.
 
-FORMULAE USED
+### FORMULAE USED
 
 1.Volume of cuboid = length x breadth x height
 2.Volume of cylinder = pi x r^2 x h
@@ -10,7 +11,7 @@ FORMULAE USED
 6.Total mass = mass of individual item x quantity
 7.Net embodied energy = unit embodied energy x total mass
 
-NOTE
+### NOTE
 
 1.Height , depth and thickness are used synonymously
 2.Width and breadth are the same terms
@@ -27,7 +28,7 @@ Densities in kg/m^3
 3.Nylon rod =1140
 4.Steel = 7750
 
-EMBODIED ENERGY CALCULATION
+### EMBODIED ENERGY CALCULATION
 <html>
 <body>
 
