@@ -28,20 +28,21 @@ Densities in kg/m^3
 4.Steel = 7750
 
 EMBODIED ENERGY CALCULATION
-
 <html>
 <body>
 
-Consumabler | Length(m) | Bredth(m) | Thickness(m) | Volume(cubic meteres) | Weight(kg) | Quantity | Total  weight | Embodied Energy(MJ/KG) | Totalemboidied Energy(MJ)
-           -- | --      | --     | -- | -- | -- | -- | -- | -- | --
-Foam Sheet    | 0.6096  | 0.6096 | 0.012m | 0.00445 | 0.2759 | 1 | 0.2759 | 85 | 23.4515
-Nylon rod     | 0.254   | -- | 0.025m | 0.00635 | 0.1 | 3 | 0.3 | 148 | 44.4
-L-Clamp       | --      | -- | -- | -- | 0.2 | 18 | 3.6 | 153 | 244.8
-Screw         | --      | -- | -- | -- | 0.008 | 52 | 0.416 | 153 | 63.64
-Acrylic sheet | 0.12    | 0.051 | 0.005 | 3.06 | 0.036 | 6 | 0.216 | 117 | 25.272
-              |         |   |   |   |   |   |   | Net Emboided energy = | 401.5
+Consumabler | Length(m) | Bredth(m) | Thickness(m) | Volume(cubic meteres) | Weight(kg) | Quantity | Total  weight | Embodied Energy(MJ/KG) | Total emboidied Energy(MJ)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Foam Sheet | 0.6096 | 0.6096 | 0.012m | 0.00445 | 0.2759 | 1 | 0.2759 | 85 | 23.4515
+Nylon rod | 0.254 | -- | 0.025m | 0.00635 | 0.1 | 3 | 0.3 | 148 | 44.4
+L-Clamp | -- | -- | -- | -- | 0.2 | 18 | 3.6 | 153 | 244.8
+Screw | -- | -- | -- | -- | 0.008 | 52 | 0.416 | 153 | 63.64
+Acrylic sheet | 0.12 | 0.051 | 0.005 | 3.06 | 0.036 | 6 | 0.216 | 117 | 25.272
+  |   |   |   |   |   |   |   | Net Emboided energy = | 401.5
 
 <!--EndFragment-->
 </body>
 </html>
+
+
 
