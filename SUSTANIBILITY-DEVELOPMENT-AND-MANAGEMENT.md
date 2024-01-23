@@ -47,7 +47,8 @@ Acrylic sheet | 0.12 | 0.051 | 0.005 | 3.06 | 0.036 | 6 | 0.216 | 117 | 25.272
 
 
 
- alternative
+** alternative**
+
 polycarbonate sheet=1180
 rockwool board=120
 polyethlene rod=940
