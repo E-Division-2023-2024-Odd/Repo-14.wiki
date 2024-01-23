@@ -47,3 +47,18 @@ Acrylic sheet | 0.12 | 0.051 | 0.005 | 3.06 | 0.036 | 6 | 0.216 | 117 | 25.272
 
 
 
+ alternative
+polycarbonate sheet=1180
+rockwool board=120
+polyethlene rod=940
+
+
+
+Consumabler | Length(m) | Bredth(m) | Thickness(m) | Volume(cubic meteres) | Weight(kg) | Quantity | Total  weight | Embodied Energy(MJ/KG) | Total emboidied Energy(MJ)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+plywood | 0.6 | 0.6 | 0.008 | 0.00288 | 1.44 | 1 | 0.17856 | 10.40 | 14.976
+polyethylene rod| 0.22| -- | --| 0.00043 | 0.4902 | 3| 0.4902 | 53.7 | 26.32
+L-Clamp | -- | -- | -- | -- | 0.2 | 18 | 3.6 | 153 | 244.8
+Screw | -- | -- | -- | -- | 0.008 | 52 | 0.416 | 153 | 63.64
+fiber glass| 0.12 | 0.051 | 0.005 | 3.06 | 0.036 | 6 | 0.216 | 117 | 25.272
+  |   |   |   |   |   |   |   | Net Emboided energy = | 400.2
